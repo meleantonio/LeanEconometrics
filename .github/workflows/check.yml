@@ -54,6 +54,7 @@ jobs:
           - Hansen/CensoringSelection
           - Hansen/ModelSelection
           - Hansen/MachineLearning
+          - DeChaisemartinDHaultfoeuille/TwoWayFixedEffects
     defaults:
       run:
         working-directory: ${{ matrix.project }}
