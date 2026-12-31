@@ -1,28 +1,36 @@
-{"version": "1.2.0",
+{
+ "version": "1.2.0",
  "packagesDir": ".lake/packages",
- "packages":
- [{"type": "path",
+ "packages": [
+  {
+   "type": "path",
    "scope": "",
    "name": "HANLeastSquaresAlgebra",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../../Hansen/LeastSquaresAlgebra",
-   "configFile": "lakefile.toml"},
-  {"type": "path",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
    "scope": "",
    "name": "HAYFiniteSampleOLS",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../../Hayashi/FiniteSampleOLS",
-   "configFile": "lakefile.toml"},
-  {"type": "path",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
    "scope": "",
    "name": "EMFMatrixAlgebra",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../../Foundations/MatrixAlgebra",
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover-community/mathlib4.git",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/mathlib4.git",
    "type": "git",
    "subDir": null,
    "scope": "",
@@ -31,24 +39,28 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.34.0",
    "inherited": false,
-   "configFile": "lakefile.lean"},
-  {"type": "path",
+   "configFile": "lakefile.lean"
+  },
+  {
+   "type": "path",
    "scope": "",
    "name": "HANConditionalExpectation",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir":
-   "../../Hansen/LeastSquaresAlgebra/../../Hansen/ConditionalExpectation",
-   "configFile": "lakefile.toml"},
-  {"type": "path",
+   "dir": "../../Hansen/LeastSquaresAlgebra/../../Hansen/ConditionalExpectation",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
    "scope": "",
    "name": "EMFSamplingDistributions",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir":
-   "../../Hansen/LeastSquaresAlgebra/../../Hayashi/FiniteSampleOLS/../../Foundations/SamplingDistributions",
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover-community/plausible",
+   "dir": "../../Hansen/LeastSquaresAlgebra/../../Hayashi/FiniteSampleOLS/../../Foundations/SamplingDistributions",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/plausible",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -57,8 +69,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover-community/LeanSearchClient",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/LeanSearchClient",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -67,8 +81,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover-community/import-graph",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/import-graph",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -77,8 +93,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover-community/ProofWidgets4",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/ProofWidgets4",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -87,8 +105,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.lean"},
-  {"url": "https://github.com/leanprover-community/aesop",
+   "configFile": "lakefile.lean"
+  },
+  {
+   "url": "https://github.com/leanprover-community/aesop",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -97,8 +117,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "master",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover-community/quote4",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/quote4",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -107,8 +129,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "master",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover-community/batteries",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover-community/batteries",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -117,8 +141,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/LeanEconomics/DynamicProgramming.git",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/LeanEconomics/DynamicProgramming.git",
    "type": "git",
    "subDir": "LjungqvistSargent/LinearProjections",
    "scope": "",
@@ -127,8 +153,10 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "570b1e542742a8b8162739da76979e89336e0d64",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"url": "https://github.com/leanprover/lean4-cli",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "url": "https://github.com/leanprover/lean4-cli",
    "type": "git",
    "subDir": null,
    "scope": "leanprover",
@@ -137,15 +165,19 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.34.0",
    "inherited": true,
-   "configFile": "lakefile.toml"},
-  {"type": "path",
+   "configFile": "lakefile.toml"
+  },
+  {
+   "type": "path",
    "scope": "",
    "name": "PartialInformation",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir":
-   "../../Hansen/LeastSquaresAlgebra/../../Hansen/ConditionalExpectation/.lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
-   "configFile": "lakefile.toml"}],
+   "dir": ".lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
+   "configFile": "lakefile.toml"
+  }
+ ],
  "name": "HANLeastSquaresRegression",
  "lakeDir": ".lake",
- "fixedToolchain": false}
+ "fixedToolchain": false
+}
