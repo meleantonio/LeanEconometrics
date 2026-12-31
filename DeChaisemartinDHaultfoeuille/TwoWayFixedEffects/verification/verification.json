@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T20:22:06.048253+00:00",
+  "checked_at_utc": "2026-12-31T20:22:43.660845+00:00",
   "theorems": 91,
   "module_theorems": {
     "CDHTwoWayFixedEffects/Panel.lean": 10,
@@ -1548,7 +1548,7 @@
     "CDHTwoWayFixedEffects.lean": "c9124a89aaa8c6db2a8a09cc30e7f3d8562b565e0c9b2f6ed9595b91fce5d89b",
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "674235d009c9836b9b3ea307c1404a283bf2b0971092caa25c17d37eb48927fd",
-    "lake-manifest.json": "9ba339ae0a1baaf7dbc8e323db9435a17c0585af6c39764dd169a036c2f4082a",
+    "lake-manifest.json": "b5005839591759be6ca2857a33a271edf8876958255aadc5a2f7545a3851339d",
     "proof-manifest.json": "3f2f9d18f84f0c2025697aa24abacd4e484d8e6fd5a39d22fbba00a97e446af3",
     "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
     "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
