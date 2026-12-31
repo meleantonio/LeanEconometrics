@@ -1,0 +1,1560 @@
+{
+  "checked_at_utc": "2026-12-31T20:22:43.660845+00:00",
+  "theorems": 91,
+  "module_theorems": {
+    "CDHTwoWayFixedEffects/Panel.lean": 10,
+    "CDHTwoWayFixedEffects/Residuals.lean": 28,
+    "CDHTwoWayFixedEffects/Decomposition.lean": 25,
+    "CDHTwoWayFixedEffects/Monotonicity.lean": 10,
+    "CDHTwoWayFixedEffects/Counterexample.lean": 18
+  },
+  "audited_declarations": 152,
+  "declarations": [
+    {
+      "name": "CDH.PanelDesign",
+      "kind": "structure",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.mk",
+      "kind": "constructor",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.N",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.D",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.pos",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.binary",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.treatment_nonneg",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.groupTotal",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.periodTotal",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.total",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.treatedTotal",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.groupMean",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.periodMean",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.grandMean",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.groupTotal_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.periodTotal_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.total_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.treatedTotal_nonneg",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.treatedTotal_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.share",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.mass",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.mass_nonneg",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.mass_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.sum_mass",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.sum_treated",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Panel.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual",
+      "kind": "structure",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.mk",
+      "kind": "constructor",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.alpha",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.gamma",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.lambda",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.eps",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.decomp",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.groupFOC",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.periodFOC",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.orthogonal",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.frisch_waugh",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.orthogonal_difference",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.weighted_sq_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.unique",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.Noncollinear",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.cross_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.exists_treated",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.treatedTotal_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.denom",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.denom_eq_treated",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.denom_eq_cross",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.denom_eq_sq",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.denom_pos",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.w",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.W",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.W_div_share",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sum_W",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sum_mass_w",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sum_treated_W",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.fixedEffects",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.weightedForm",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.weightedForm_nondegenerate",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.exists_weighted_projection",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.exists_residual",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.noncollinear_iff",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.Separable",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.CommonGrowth",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.commonGrowth_iff_separable",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.size_mul_total",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.sum_periodMean",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.sum_groupMean",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.doubleDemeaned",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.doubleDemeaned_groupFOC",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.doubleDemeaned_periodFOC",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.separableResidual",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.eps_eq_doubleDemeaned",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.GrowthTypo.design",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.GrowthTypo.time_invariance_insufficient",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Residuals.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes",
+      "kind": "structure",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.mk",
+      "kind": "constructor",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.Y0_cond",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.Delta_cond",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.Y_cond",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.observed",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.common",
+      "kind": "projection",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.ofMeans",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.changes_of_adjacent",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.ofAdjacentMeans",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.ofEffects",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.withEffects",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.ConditionalOutcomes.lemma_one",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.att",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.att_eq_treated",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.coefficient",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.loading",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.coefficient_eq_sum",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.beta",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.untreated_zero",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.mass_mul_w",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.decomposition",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.theorem_one_conditional",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.homogeneous",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.bias",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.unit_weights",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.sigmaDelta",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sigmaW",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sigmaW_sq",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sigmaW_eq_zero_iff",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.abs_bias_le",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.beta_eq_att_of_sigmaW_zero",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.abs_beta_le",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sigmaDelta_lower_bound",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sharpEffects",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sharpEffects_att",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.sharp_attainment",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.corollary_one",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.condExp_sum_eq",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.condExp_panel",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.integral_eq_of_condExp_eq",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.theorem_one_unconditional",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.theorem_one_from_outcomes",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Decomposition.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.Staggered",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.AdoptsAt",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.staggered_monotone",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.treated_later",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.adoptsAt_of_first",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.periodMean_monotone",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.PanelDesign.groupMean_adoption",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.w_lt_iff_periodMean_gt",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.w_lt_iff_groupMean_gt",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.proposition_one",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.staggered_weights",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.TWFEResidual.earlier_adopter_weights",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Monotonicity.lean"
+    },
+    {
+      "name": "CDH.Example.panel",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.staggered",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.separable",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.fit",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.residuals",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.noncollinear",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.treated_total",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.denominator",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.weights",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.effective_weights",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.negative_weights",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.decomposition",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.did\u2081",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.did\u2082",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.did\u2081_eq",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.did\u2082_eq",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.did_decomposition",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.reversal",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.positive_effects",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.sign_reversal",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.sign_reversal_unconditional",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.homogeneous",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.unequal",
+      "kind": "def",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    },
+    {
+      "name": "CDH.Example.unequal_residual",
+      "kind": "theorem",
+      "module": "CDHTwoWayFixedEffects/Counterexample.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "CDH.PanelDesign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.N": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.D": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.binary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.treatment_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.groupTotal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.periodTotal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.treatedTotal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.groupMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.periodMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.grandMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.groupTotal_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.periodTotal_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.total_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.treatedTotal_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.treatedTotal_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.mass_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.mass_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.sum_mass": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.sum_treated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.alpha": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.gamma": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.lambda": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.eps": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.decomp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.groupFOC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.periodFOC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.orthogonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.frisch_waugh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.orthogonal_difference": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.weighted_sq_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.unique": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.Noncollinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.cross_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.exists_treated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.treatedTotal_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.denom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.denom_eq_treated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.denom_eq_cross": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.denom_eq_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.denom_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.W_div_share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sum_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sum_mass_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sum_treated_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.fixedEffects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.weightedForm": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.weightedForm_nondegenerate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.exists_weighted_projection": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.exists_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.noncollinear_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.Separable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.CommonGrowth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.commonGrowth_iff_separable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.size_mul_total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.sum_periodMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.sum_groupMean": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.doubleDemeaned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.doubleDemeaned_groupFOC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.doubleDemeaned_periodFOC": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.separableResidual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.eps_eq_doubleDemeaned": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.GrowthTypo.design": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.GrowthTypo.time_invariance_insufficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.Y0_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.Delta_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.Y_cond": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.observed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.common": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.ofMeans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.changes_of_adjacent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.ofAdjacentMeans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.ofEffects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.withEffects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.ConditionalOutcomes.lemma_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.att": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.att_eq_treated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.coefficient": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.loading": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.coefficient_eq_sum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.beta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.untreated_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.mass_mul_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.theorem_one_conditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.homogeneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.bias": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.unit_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.sigmaDelta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sigmaW": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sigmaW_sq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sigmaW_eq_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.abs_bias_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.beta_eq_att_of_sigmaW_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.abs_beta_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sigmaDelta_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sharpEffects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sharpEffects_att": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.sharp_attainment": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.corollary_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.condExp_sum_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.condExp_panel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.integral_eq_of_condExp_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.theorem_one_unconditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.theorem_one_from_outcomes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.Staggered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.AdoptsAt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.staggered_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.treated_later": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.adoptsAt_of_first": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.periodMean_monotone": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.PanelDesign.groupMean_adoption": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.w_lt_iff_periodMean_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.w_lt_iff_groupMean_gt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.proposition_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.staggered_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.TWFEResidual.earlier_adopter_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.panel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.staggered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.separable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.fit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.residuals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.noncollinear": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.treated_total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.denominator": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.effective_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.negative_weights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.did\u2081": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.did\u2082": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.did\u2081_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.did\u2082_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.did_decomposition": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.positive_effects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.sign_reversal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.sign_reversal_unconditional": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.homogeneous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.unequal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CDH.Example.unequal_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "CDHTwoWayFixedEffects/Panel.lean": "5e7d519fa1a1373320c6f6f47623bcec2dc6de4c100f7ad4958c2b206827c02b",
+    "CDHTwoWayFixedEffects/Residuals.lean": "673686d80bea76bd0bd1706d8fbe6e9023f0ef74cdb7589dea0766b8a2f54843",
+    "CDHTwoWayFixedEffects/Decomposition.lean": "130ac68ba1333bc26ae31b16042ed1b1f5432176b60d5a3ff91a864affd2fe8b",
+    "CDHTwoWayFixedEffects/Monotonicity.lean": "ff6877c9de060c5f68a3b81dba09a81b169be14055fc929b8d99010f6055efb5",
+    "CDHTwoWayFixedEffects/Counterexample.lean": "f82173ea69ea7254bf58a4d0a0ad1160b019a7ea047813ce5c36f81adf6b93d0",
+    "CDHTwoWayFixedEffects.lean": "c9124a89aaa8c6db2a8a09cc30e7f3d8562b565e0c9b2f6ed9595b91fce5d89b",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "674235d009c9836b9b3ea307c1404a283bf2b0971092caa25c17d37eb48927fd",
+    "lake-manifest.json": "b5005839591759be6ca2857a33a271edf8876958255aadc5a2f7545a3851339d",
+    "proof-manifest.json": "3f2f9d18f84f0c2025697aa24abacd4e484d8e6fd5a39d22fbba00a97e446af3",
+    "scripts/verify.py": "a70b1fa704dd590f937f8b37682afa88a9d85a9150065acb935c7d2c9589da3b",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "899ef3f88a3d1a9f6f1fe7173bfb0ed35ceda87876a737e9a494fb75adf1137a",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Sharp binary treatment in a finite panel, TWFE residuals and weights, Theorem 1, Proposition 1, Corollary 1 part 1 and the staggered adoption example.",
+  "source": "de Chaisemartin and D'Haultf\u0153uille (2020), Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects, American Economic Review 110(9), 2964\u20132996. DOI 10.1257/aer.20181169. Internal references follow arXiv:1803.08807v7."
+}

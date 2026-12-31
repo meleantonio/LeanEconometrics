@@ -1,0 +1,19 @@
+{
+  "library": "CDHTwoWayFixedEffects",
+  "modules": [
+    "CDHTwoWayFixedEffects/Panel.lean",
+    "CDHTwoWayFixedEffects/Residuals.lean",
+    "CDHTwoWayFixedEffects/Decomposition.lean",
+    "CDHTwoWayFixedEffects/Monotonicity.lean",
+    "CDHTwoWayFixedEffects/Counterexample.lean"
+  ],
+  "theorem_counts": {
+    "CDHTwoWayFixedEffects/Panel.lean": 10,
+    "CDHTwoWayFixedEffects/Residuals.lean": 28,
+    "CDHTwoWayFixedEffects/Decomposition.lean": 25,
+    "CDHTwoWayFixedEffects/Monotonicity.lean": 10,
+    "CDHTwoWayFixedEffects/Counterexample.lean": 18
+  },
+  "scope": "Sharp binary treatment in a finite panel, TWFE residuals and weights, Theorem 1, Proposition 1, Corollary 1 part 1 and the staggered adoption example.",
+  "source": "de Chaisemartin and D'Haultfœuille (2020), Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects, American Economic Review 110(9), 2964–2996. DOI 10.1257/aer.20181169. Internal references follow arXiv:1803.08807v7."
+}

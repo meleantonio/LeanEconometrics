@@ -1,9 +1,9 @@
 # Econometrics in Lean
 
 Checked econometric theory, following Fumio Hayashi, *Econometrics* (Princeton University Press,
-2000), and Bruce E. Hansen, *Econometrics* (Princeton University Press, 2022). Each folder is an
-independent Lean/Mathlib project for one chapter, with precise statements, a source map to the
-book's results and pages, and reproducible proof checks. Shared probability and matrix
+2000), and Bruce E. Hansen, *Econometrics* (Princeton University Press, 2022). Each project is an
+independent Lean/Mathlib library with precise statements, a source map to the original results
+and pages, and reproducible proof checks. Shared probability and matrix
 infrastructure that both books use lives under `Foundations/`, Hayashi under `Hayashi/`, and
 Hansen under `Hansen/`. Where the books state the same result, it is proved once, in the more
 general setting, and the other book's statement is a corollary that points to it.
@@ -71,6 +71,12 @@ pinned revision (see [PROVENANCE.md](PROVENANCE.md)).
 | [Hansen/CensoringSelection](Hansen/CensoringSelection/README.md) | 27 Censoring and Selection | 115 theorems: censored and truncated moments, marginal effects and attenuation; Greene's projection result β_BLP = (1−π)β with instance; Tobit likelihood, Olsen form, global concavity, Hessian definiteness and MLE consistency with instance; nonparametric identification, censored quantiles, CLAD/CQR population identification; selection: inverse Mills ratio, (27.6)–(27.10), selection bias iff ρ ≠ 0; Heckman joint density and likelihood, Heckit moment and generated-regressor variance; Honoré symmetry under exchangeability; Exercises 27.1–27.8; corrections to the Heckman density and variance, the Tobit Hessian, identification and Honoré's condition (counterexamples) | [Chapter overview](Hansen/CensoringSelection/README.md) |
 | [Hansen/ModelSelection](Hansen/ModelSelection/README.md) | 28 Model Selection, Stein Shrinkage, and Model Averaging | 175 theorems: AIC/BIC/FPE/GCV algebra and rules; Schwarz (Theorem 28.1) exactly for the normal regression; WMSE and linear shrinkage (Theorem 28.11); KLIC, Theorems 28.2–28.4; Mallows (Theorem 28.5) and Li's optimality (Theorem 28.9, via Whittle's inequalities) with instance; cross-validation unbiasedness; consistent selection (Theorems 28.6–28.8) with instances; FIC; James–Stein dominance (Theorem 28.12) via Stein's identity and E[χ²_K(λ)⁻¹] ≤ 1/(K−2); model averaging (S-AIC/S-BIC weights, Mallows and jackknife averaging); exercises; corrections to Theorem 28.4, the FIC rule, the AIC level, Definition 28.4, three proofs, Exercise 28.4 and the Mallows display (counterexamples) | [Chapter overview](Hansen/ModelSelection/README.md) |
 | [Hansen/MachineLearning](Hansen/MachineLearning/README.md) | 29 Machine Learning | 138 theorems: p-norms and high-dimensional facts; ridge (uniqueness, dual form, LOO identity Theorem 29.1, Mallows form, MSE dominance Theorem 29.2 under homoskedasticity, false as printed); Lasso (existence, convexity, KKT characterisation, common fit and 1-norm, soft/hard thresholding, elastic net); the Lasso oracle inequality (Theorem 29.3) under the REC with a sub-Gaussian maximal inequality and instance; trees, out-of-bag counts and bagging variance; Lasso IV, Neyman orthogonality, DML cross-fitting algebra; Exercises 29.1–29.8; corrections to Theorem 29.2, the LOO formula, the tail exponent, (29.20) and DML1 (counterexamples); distributional Theorems 29.4–29.6 deferred | [Chapter overview](Hansen/MachineLearning/README.md) |
+
+## Research papers
+
+| Project | Paper | Checked results | Start here |
+| --- | --- | --- | --- |
+| [DeChaisemartinDHaultfoeuille/TwoWayFixedEffects](DeChaisemartinDHaultfoeuille/TwoWayFixedEffects/README.md) | de Chaisemartin & D'Haultfœuille (2020), Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects | Conditional and unconditional TWFE decomposition, weight comparisons under common growth, sharp dispersion bound at zero conditional ATT and a 2×3 sign reversal | [Source map](DeChaisemartinDHaultfoeuille/TwoWayFixedEffects/docs/source-map.md) |
 
 ## Checking a project
 
