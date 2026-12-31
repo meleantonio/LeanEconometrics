@@ -1,45 +1,35 @@
-{
- "version": "1.2.0",
+{"version": "1.2.0",
  "packagesDir": ".lake/packages",
- "packages": [
-  {
-   "type": "path",
+ "packages":
+ [{"type": "path",
    "scope": "",
    "name": "HAYSingleEquationGMM",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../../Hayashi/SingleEquationGMM",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "EMFExtremumEstimators",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../../Foundations/ExtremumEstimators",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "EMFAsymptotics",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../../Foundations/Asymptotics",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "EMFMatrixAlgebra",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
    "dir": "../../Foundations/MatrixAlgebra",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover-community/mathlib4.git",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover-community/mathlib4.git",
    "type": "git",
    "subDir": null,
    "scope": "",
@@ -48,37 +38,30 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.34.0",
    "inherited": false,
-   "configFile": "lakefile.lean"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.lean"},
+  {"type": "path",
    "scope": "",
    "name": "HAYLargeSampleTheory",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir": "../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "HAYFiniteSampleOLS",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir": "../../Hayashi/SingleEquationGMM/../../Hayashi/FiniteSampleOLS",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "EMFSamplingDistributions",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": "../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/SamplingDistributions",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/LeanEconomics/DynamicProgramming.git",
+   "dir":
+   "../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/SamplingDistributions",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/LeanEconomics/DynamicProgramming.git",
    "type": "git",
    "subDir": "EconomicDynamics/StructuralEstimation",
    "scope": "",
@@ -87,19 +70,16 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "570b1e542742a8b8162739da76979e89336e0d64",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "EMFErgodicStationary",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": "../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/LeanEconomics/DynamicProgramming.git",
+   "dir":
+   "../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/LeanEconomics/DynamicProgramming.git",
    "type": "git",
    "subDir": "StochasticStability/LimitTheorems",
    "scope": "",
@@ -108,10 +88,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "570b1e542742a8b8162739da76979e89336e0d64",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover-community/plausible",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover-community/plausible",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -120,10 +98,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover-community/LeanSearchClient",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover-community/LeanSearchClient",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -132,10 +108,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover-community/import-graph",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover-community/import-graph",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -144,10 +118,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover-community/ProofWidgets4",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover-community/ProofWidgets4",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -156,10 +128,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.lean"
-  },
-  {
-   "url": "https://github.com/leanprover-community/aesop",
+   "configFile": "lakefile.lean"},
+  {"url": "https://github.com/leanprover-community/aesop",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -168,10 +138,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "master",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover-community/quote4",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover-community/quote4",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -180,10 +148,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "master",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover-community/batteries",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover-community/batteries",
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
@@ -192,10 +158,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/LeanEconomics/DynamicProgramming.git",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/LeanEconomics/DynamicProgramming.git",
    "type": "git",
    "subDir": "LjungqvistSargent/LinearProjections",
    "scope": "",
@@ -204,10 +168,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "570b1e542742a8b8162739da76979e89336e0d64",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/LeanEconomics/DynamicProgramming.git",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/LeanEconomics/DynamicProgramming.git",
    "type": "git",
    "subDir": "LjungqvistSargent/TimeSeries",
    "scope": "",
@@ -216,10 +178,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "570b1e542742a8b8162739da76979e89336e0d64",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/LeanEconomics/DynamicProgramming.git",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/LeanEconomics/DynamicProgramming.git",
    "type": "git",
    "subDir": "EconomicDynamics/ErgodicTheory",
    "scope": "",
@@ -228,10 +188,8 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "570b1e542742a8b8162739da76979e89336e0d64",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/leanprover/lean4-cli",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/leanprover/lean4-cli",
    "type": "git",
    "subDir": null,
    "scope": "leanprover",
@@ -240,91 +198,80 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.34.0",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "PartialInformation",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "AKMMRealBusinessCycles",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "MarkovProcesses",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../EconomicDynamics/MarkovProcesses",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../EconomicDynamics/MarkovProcesses",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "MarkovDynamics",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../FiniteStates/MarkovDynamics",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../FiniteStates/MarkovDynamics",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "AKMMUncertainty",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "AKMMLaborSupply",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../LaborSupply",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../LaborSupply",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "NeoclassicalGrowth",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../../EconomicDynamics/NeoclassicalGrowth",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../../EconomicDynamics/NeoclassicalGrowth",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "AKMMCompetitiveEquilibrium",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "AKMMDynamicOptimization",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "url": "https://github.com/LeanEconomics/InternationalEconomics.git",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization",
+   "configFile": "lakefile.toml"},
+  {"url": "https://github.com/LeanEconomics/InternationalEconomics.git",
    "type": "git",
    "subDir": "InternationalFinancialMarkets",
    "scope": "",
@@ -333,73 +280,63 @@
    "manifestFile": "lake-manifest.json",
    "inputRev": "8dd8e672a5823910a34dcfa8e8893d7e8a4d06ad",
    "inherited": true,
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "CompleteMarkets",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/CompleteMarkets",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/CompleteMarkets",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "RationalExpectations",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/RationalExpectations",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/RationalExpectations",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "EquilibriumApplications",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../RecursiveMethods/EquilibriumApplications",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../RecursiveMethods/EquilibriumApplications",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "OverlappingGenerations",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../EconomicDynamics/OverlappingGenerations",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../EconomicDynamics/OverlappingGenerations",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "EulerTransversality",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../Extensions/EulerTransversality",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../Extensions/EulerTransversality",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "DeterministicDynamics",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDynamics",
-   "configFile": "lakefile.toml"
-  },
-  {
-   "type": "path",
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDynamics",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
    "scope": "",
    "name": "DeterministicDP",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
-   "dir": ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDP",
-   "configFile": "lakefile.toml"
-  }
- ],
+   "dir":
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDP",
+   "configFile": "lakefile.toml"}],
  "name": "HAYExtremumEstimators",
  "lakeDir": ".lake",
- "fixedToolchain": false
-}
+ "fixedToolchain": false}
