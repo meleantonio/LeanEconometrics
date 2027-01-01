@@ -189,19 +189,11 @@
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
-   "name": "PartialInformation",
-   "manifestFile": "lake-manifest.json",
-   "inherited": true,
-   "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/.lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
-   "configFile": "lakefile.toml"},
-  {"type": "path",
-   "scope": "",
    "name": "AKMMRealBusinessCycles",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -209,7 +201,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../EconomicDynamics/MarkovProcesses",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../EconomicDynamics/MarkovProcesses",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -217,7 +209,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../FiniteStates/MarkovDynamics",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../FiniteStates/MarkovDynamics",
    "configFile": "lakefile.toml"},
   {"url": "https://github.com/leanprover/lean4-cli",
    "type": "git",
@@ -241,11 +233,19 @@
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
+   "name": "PartialInformation",
+   "manifestFile": "lake-manifest.json",
+   "inherited": true,
+   "dir":
+   ".lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
+   "configFile": "lakefile.toml"},
+  {"type": "path",
+   "scope": "",
    "name": "AKMMUncertainty",
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -253,7 +253,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../LaborSupply",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../LaborSupply",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -261,7 +261,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../../EconomicDynamics/NeoclassicalGrowth",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../../EconomicDynamics/NeoclassicalGrowth",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -269,7 +269,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -277,7 +277,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization",
    "configFile": "lakefile.toml"},
   {"url": "https://github.com/LeanEconomics/InternationalEconomics.git",
    "type": "git",
@@ -295,7 +295,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/CompleteMarkets",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/CompleteMarkets",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -303,7 +303,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/RationalExpectations",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../../EconomicDynamics/RationalExpectations",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -311,7 +311,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../RecursiveMethods/EquilibriumApplications",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../RecursiveMethods/EquilibriumApplications",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -319,7 +319,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../EconomicDynamics/OverlappingGenerations",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../CompetitiveEquilibrium/../../EconomicDynamics/OverlappingGenerations",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -327,7 +327,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../Extensions/EulerTransversality",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../Extensions/EulerTransversality",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -335,7 +335,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDynamics",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDynamics",
    "configFile": "lakefile.toml"},
   {"type": "path",
    "scope": "",
@@ -343,7 +343,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hayashi/ExtremumEstimators/../../Hayashi/SingleEquationGMM/../../Hayashi/LargeSampleTheory/../../Foundations/ErgodicStationary/.lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDP",
+   ".lake/packages/LSTimeSeries/LjungqvistSargent/TimeSeries/../../AKMM/RealBusinessCycles/../Uncertainty/../DynamicOptimization/../../RecursiveMethods/DeterministicDP",
    "configFile": "lakefile.toml"}],
  "name": "HANMEstimators",
  "lakeDir": ".lake",

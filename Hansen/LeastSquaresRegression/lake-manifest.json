@@ -144,7 +144,7 @@
    "manifestFile": "lake-manifest.json",
    "inherited": true,
    "dir":
-   "../../Hansen/LeastSquaresAlgebra/../../Hansen/ConditionalExpectation/.lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
+   ".lake/packages/LSLinearProjections/LjungqvistSargent/LinearProjections/../../EconomicDynamics/PartialInformation",
    "configFile": "lakefile.toml"}],
  "name": "HANLeastSquaresRegression",
  "lakeDir": ".lake",
